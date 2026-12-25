@@ -1,0 +1,7 @@
+package com.seshathri.jobtracker.repository;
+
+import com.seshathri.jobtracker.model.JobApplication;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface JobApplicationRepository extends JpaRepository<JobApplication, Long> {
+}
